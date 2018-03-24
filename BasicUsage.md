@@ -40,7 +40,7 @@ Use `maxSelectable(maxSelectable: Int)` to limit maximum selectable number.
 Use `progressRate(toShow: Boolean)` to show current selected progress rate or not.
 
 ### Screen Orientation
-Use `restrictOrientation(orientation: Int)` to set the desired orientation of image selecting Activity. All the possible values are placed in class `android.content.pm.ActivityInfo`.
+Use `restrictOrientation(orientation: Int)` to set the desired orientation of file selecting Activity. All the possible values are placed in class `android.content.pm.ActivityInfo`.
 
 Here are the details:
 
